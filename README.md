@@ -204,3 +204,10 @@ MIT
   <br /><br />
   <a href="https://exe.dev"><img src="packages/coding-agent/docs/images/exy.png" alt="Exy mascot" width="48" /><br />exe.dev</a>
 </p>
+
+## Pi-Guardian 扩展使用说明
+
+启动项目后，系统会自动加载安全守卫拦截逻辑。
+
+- 当输入内容包含密码、API Key 时，AI 的写入将被自动拦截。
+- 运行命令：`node .\packages\coding-agent\dist\cli.js`
